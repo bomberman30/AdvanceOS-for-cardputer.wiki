@@ -21,6 +21,30 @@ Recive Device Code!!
 look at the line CommandEntry commands[]
 add the command in the left side and the function name in the right 
 
+
+
+
+# ESP Project Remote Control
+The Cardputer can be used as a remote control for other ESP devices!
+
+## How to Use ESP Project Remote Control
+Here is an example video showing how to control your ESP devices: [link]
+
+1. Go to **Extra → ESP Project Remote Control → Create Command File**  
+2. Choose a file name. It is recommended to use the device’s purpose, e.g. *"my LED strip"* or *"my RC car"*.  
+3. Choose a **DeviceID**. You can keep it as `"all"` (recommended), which will send commands to all devices.  
+4. Add as many commands as you need (don’t forget to give each command a name).  
+5. Save the file!
+
+After saving, choose **Open RC File Directory**.  
+Open your file and send your commands easily! (You can always edit the commands later in a text editor.)
+
+
+
+
+
+
+
 ## Code For ESP Core 2 (best for platformIO or arduino ide esp core 2)
 
 ```cpp
