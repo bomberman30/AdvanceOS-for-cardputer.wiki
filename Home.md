@@ -8,6 +8,7 @@ The Cardputer can be used as a remote control for other ESP devices!
 
 ## How to Use ESP Project Remote Control
 Here is an example video showing how to control your ESP devices: [[link](https://www.youtube.com/watch?v=5oe_FE2rbww)]
+https://www.youtube.com/watch?v=5oe_FE2rbww
 
 1. Go to **Extra → ESP Project Remote Control → Create Command File**  
 2. Choose a file name. It is recommended to choose name as the device’s purpose, e.g. *"my LED strip"* or *"my RC car"*.  
