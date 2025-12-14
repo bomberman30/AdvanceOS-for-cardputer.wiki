@@ -1,29 +1,5 @@
 Welcome to the AdvanceOS-for-cardputer wiki!
 
-# ESP Project Remote Controll
-the cardputer can use as remote controll on other esp devices!!!
-How To Use ESP Project Remote Controll
-here is example video to controll on your esp devices
-link
-Go To Extra-> ESP Project Remote Control-> create command file
-
-Choose file name , recomend the divece purpuse like "my led stripe" or "my rc car" etc...
-choose DeviceID. you can keep it "all"(recomanded)(all send to all devices)
-Add As Much Commands that you need( don't forget to give the commands a name)
-Save The File!!
-
-After save choose "open RC file directory"
-open Your File and Send Your Commands easely!! (you always can edit the commands in text editor)
-
-
-
-Recive Device Code!!
-look at the line CommandEntry commands[]
-add the command in the left side and the function name in the right 
-
-
-
-
 # ESP Project Remote Control
 The Cardputer can be used as a remote control for other ESP devices!
 
@@ -31,18 +7,13 @@ The Cardputer can be used as a remote control for other ESP devices!
 Here is an example video showing how to control your ESP devices: [link]
 
 1. Go to **Extra → ESP Project Remote Control → Create Command File**  
-2. Choose a file name. It is recommended to use the device’s purpose, e.g. *"my LED strip"* or *"my RC car"*.  
+2. Choose a file name. It is recommended to choose name as the device’s purpose, e.g. *"my LED strip"* or *"my RC car"*.  
 3. Choose a **DeviceID**. You can keep it as `"all"` (recommended), which will send commands to all devices.  
 4. Add as many commands as you need (don’t forget to give each command a name).  
 5. Save the file!
 
 After saving, choose **Open RC File Directory**.  
-Open your file and send your commands easily! (You can always edit the commands later in a text editor.)
-
-
-
-
-
+Open your file and send your commands easily! (You can always edit the commands later in the text editor of advanceOS.)
 
 
 ## Code For ESP Core 2 (best for platformIO or arduino ide esp core 2)
