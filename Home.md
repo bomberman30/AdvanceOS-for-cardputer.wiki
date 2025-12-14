@@ -1,6 +1,3 @@
-this page under construct!!!!!!!!!
-
-
 Welcome to the AdvanceOS-for-cardputer wiki!
 
 # ESP Project Remote Controll
