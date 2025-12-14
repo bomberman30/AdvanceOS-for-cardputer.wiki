@@ -1,7 +1,7 @@
 Welcome to the AdvanceOS-for-cardputer wiki!
 
 # ESP Project Remote Controll
-
+the cardputer can use as remote controll on other esp devices!!!
 How To Use ESP Project Remote Controll
 here is example video to controll on your esp devices
 link
@@ -12,8 +12,8 @@ choose DeviceID. you can keep it "all"(recomanded)(all send to all devices)
 Add As Much Commands that you need( don't forget to give the commands a name)
 Save The File!!
 
-After save choose open RC file directory
-open Your File and Send Your Commands easely!!
+After save choose "open RC file directory"
+open Your File and Send Your Commands easely!! (you always can edit the commands in text editor)
 
 
 
@@ -21,7 +21,7 @@ Recive Device Code!!
 look at the line CommandEntry commands[]
 add the command in the left side and the function name in the right 
 
-Code For ESP Core 2 (best for platformIO or arduino ide esp core 2)
+## Code For ESP Core 2 (best for platformIO or arduino ide esp core 2)
 
 ```cpp
 #include <Arduino.h>
@@ -114,7 +114,7 @@ void loop()
 
 
 
-Code For ESP Core 3 (for arduino ide esp core 3)
+## Code For ESP Core 3 (for arduino ide esp core 3)
 
 
 ```cpp
