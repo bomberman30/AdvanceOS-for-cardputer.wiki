@@ -3,7 +3,8 @@ this page under construct!!!!!!!!!
 
 Welcome to the AdvanceOS-for-cardputer wiki!
 
-ESP Project Remote Controll
+# ESP Project Remote Controll
+
 How To Use ESP Project Remote Controll
 here is example video to controll on your esp devices
 link
@@ -15,7 +16,13 @@ Add As Much Commands that you need( don't forget to give the commands a name)
 Save The File!!
 
 After save choose open RC file directory
+open Your File and Send Your Commands easely!!
 
+
+
+Recive Device Code!!
+look at the line CommandEntry commands[]
+add the command in the left side and the function name in the right 
 
 Code For ESP Core 2 (best for platformIO or arduino ide esp core 2)
 
@@ -99,9 +106,13 @@ void setup()
     }
 
     esp_now_register_recv_cb(OnReceive);
+// your setup here
 }
 
-void loop() {}
+void loop() 
+{
+// your setup here
+}
 ```
 
 
@@ -166,13 +177,6 @@ void runCommandByName(const String &full) {
   Serial.println("Unknown command: " + name);
 }
 
-
-
-
-
-
-
-
 void OnReceive(const esp_now_recv_info *info, const uint8_t *data, int len) {
   // Serial.print("From MAC: ");
   char macStr[18];
@@ -199,7 +203,13 @@ void setup() {
     return;
   }
   esp_now_register_recv_cb(OnReceive);
+// your setup here
+
 }
 
-void loop() {}
+void loop()
+ {
+// your loop here
+
+}
 ```
