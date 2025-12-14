@@ -3,10 +3,19 @@ this page under construct!!!!!!!!!
 
 Welcome to the AdvanceOS-for-cardputer wiki!
 
-
+ESP Project Remote Controll
 How To Use ESP Project Remote Controll
 here is example video to controll on your esp devices
 link
+Go To Extra-> ESP Project Remote Control-> create command file
+
+Choose file name , recomend the divece purpuse like "my led stripe" or "my rc car" etc...
+choose DeviceID. you can keep it "all"(recomanded)(all send to all devices)
+Add As Much Commands that you need( don't forget to give the commands a name)
+Save The File!!
+
+After save choose open RC file directory
+
 
 Code For ESP Core 2 (best for platformIO or arduino ide esp core 2)
 
