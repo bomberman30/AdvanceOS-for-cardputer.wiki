@@ -1,5 +1,8 @@
 Welcome to the AdvanceOS-for-cardputer wiki!
 
+# Use Text Editor
+coming soon!
+
 # ESP Project Remote Control
 The Cardputer can be used as a remote control for other ESP devices!
 
