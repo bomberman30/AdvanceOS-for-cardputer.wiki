@@ -1,7 +1,9 @@
 Welcome to the AdvanceOS-for-cardputer wiki!
 
 # Use Text Editor
-coming soon!
+just use arrow to move the courser, ENTER next line,
+(to use the symbols in the arrows keys hold FN key and pres the needed arrow)
+ESC for menu to save exit etc...
 
 # ESP Project Remote Control
 The Cardputer can be used as a remote control for other ESP devices!
