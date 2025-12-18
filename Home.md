@@ -1,5 +1,9 @@
 Welcome to the AdvanceOS-for-cardputer wiki!
+# Music Player
+use +/- to change volume use [ or ] to speed up or backwords
 
+# image viewer GIF viewer
+use arrows to pan +/- to zoom in or out 
 # Use Text Editor
 just use arrow to move the courser, ENTER next line,
 (to use the symbols in the arrows keys hold FN key and pres the needed arrow)
